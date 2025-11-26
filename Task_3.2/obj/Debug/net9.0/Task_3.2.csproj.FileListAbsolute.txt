@@ -1,0 +1,4 @@
+D:\Third year\Application Development\Task_3.2\obj\Debug\net9.0\Task_3.2.GeneratedMSBuildEditorConfig.editorconfig
+D:\Third year\Application Development\Task_3.2\obj\Debug\net9.0\Task_3.2.AssemblyInfoInputs.cache
+D:\Third year\Application Development\Task_3.2\obj\Debug\net9.0\Task_3.2.AssemblyInfo.cs
+D:\Third year\Application Development\Task_3.2\obj\Debug\net9.0\Task_3.2.csproj.CoreCompileInputs.cache
